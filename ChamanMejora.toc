@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: ChamanMejora
+## Notes: Avisos de Escudo de relámpagos, arma y Vorágine, y marcos de tanque y healer.
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\ChamanMejora\logo.tga
+## SavedVariables: ChamanMejoraDB
+## AddonCompartmentFunc: ChamanMejora_Abrir
+
+ChamanMejora.lua

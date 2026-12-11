@@ -1,0 +1,20 @@
+ChamanMejora 1.0.0 - addon para WoW Forever
+
+INSTALAR EN MAC
+1. Cierra el juego.
+2. Haz doble clic en ChamanMejora.zip. Sale una carpeta "ChamanMejora".
+3. En Finder pulsa Cmd+Mayus+G y pega:
+   /Applications/World of Warcraft/_forever_/Interface/AddOns
+4. Arrastra la carpeta "ChamanMejora" ahí dentro.
+   Debe quedar: AddOns/ChamanMejora/ChamanMejora.toc
+5. Abre el juego. En la pantalla de personajes, botón "Addons": marca ChamanMejora.
+
+USAR
+- Icono del rayo en el minimapa, o escribe /chaman: abre las opciones.
+- /chaman tanque y /chaman healer: asigna al jugador que tengas seleccionado.
+
+DIAGNOSTICO (hazlo la primera vez)
+1. Abre las opciones y pulsa "Diagnóstico".
+2. Pega a un muñeco unos segundos.
+3. Pulsa "Diagnóstico" otra vez y haz una captura de pantalla (Cmd+Mayus+3).
+4. Envía la captura.
