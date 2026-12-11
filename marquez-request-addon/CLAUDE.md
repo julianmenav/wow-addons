@@ -22,8 +22,10 @@ Addon de WoW Forever (Classic+ oficial de Blizzard, cliente Midnight, interfaz 1
 
 ## Empaquetar
 
+El addon vive en `ChamanMejora/`: el juego exige que la carpeta se llame igual que el `.toc`. Desde la raíz del repositorio:
+
 ```
-git archive --prefix=ChamanMejora/ -o ../ChamanMejora.zip HEAD
+git archive --prefix=ChamanMejora/ -o ChamanMejora.zip HEAD:marquez-request-addon/ChamanMejora
 ```
 
 Instalación en Mac: descomprimir en `/Applications/World of Warcraft/_forever_/Interface/AddOns/`.
